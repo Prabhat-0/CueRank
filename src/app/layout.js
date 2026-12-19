@@ -1,4 +1,4 @@
-import { Barlow_Condensed, Inter } from "next/font/google";
+import { Barlow_Condensed, Inter,Outfit } from "next/font/google";
 import "./globals.css";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
@@ -13,6 +13,7 @@ const barlowCondensed=Barlow_Condensed({
   variable:"--font-barlow-condensed",
   subsets:["latin"],
     weight: ["400", "500", "600", "700"],
+     display: "swap",
 })
 
 export const metadata = {
