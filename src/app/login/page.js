@@ -55,13 +55,13 @@ export default function LoginPage() {
                 Forgot Password
               </Link>
             </div>
-            <button
-              type="button"
-              className="flex w-full h-[52px] items-center justify-center gap-[12px] rounded-[40px] border border-[#55E489] bg-linear-to-r from-[#55E489] to-[#00A03B] px-[30px] py-[14px] font-inter text-[16px] font-semibold leading-[100%] tracking-normal text-[#11291E]"
-            >
-              Login
-            </button>
           </div>
+          <button
+            type="button"
+            className="flex w-full h-[52px] items-center justify-center gap-[12px] rounded-[40px] border border-[#55E489] bg-linear-to-r from-[#55E489] to-[#00A03B] px-[30px] py-[14px] font-inter text-[16px] font-semibold leading-[100%] tracking-normal text-[#11291E]"
+          >
+            Login
+          </button>
         </form>
         <hr className="h-px w-full border-0 bg-white/10" />
         <div className="flex items-center justify-center">
@@ -70,7 +70,7 @@ export default function LoginPage() {
           </p>
 
           <Link
-            href="/register"
+            href="/club-register"
             className="inline-block w-fit font-inter text-[16px] font-semibold leading-[1.25] tracking-normal"
             style={{
               backgroundImage:
