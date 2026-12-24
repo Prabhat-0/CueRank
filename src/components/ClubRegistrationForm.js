@@ -53,10 +53,10 @@ export default function ClubRegistrationForm() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-[20px]">
           {/* City */}
-          <InputField id="city" name="city" label="City" type="text" />
+          <InputField id="city" name="city" label="City" type="text"  variant="registration" />
 
           {/* State */}
-          <InputField id="state" name="state" label="State" type="text" />
+          <InputField id="state" name="state" label="State" type="text"  variant="registration"/>
         </div>
         {/* Full Address */}
         <InputField

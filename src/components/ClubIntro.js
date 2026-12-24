@@ -2,12 +2,12 @@ export default function ClubIntro() {
   return (
     <div className="flex w-full max-w-[460px] flex-col gap-[51px]">
       {/* Heading Group */}
-      <div className="flex flex-col">
-        <p className="font-inter text-[14px] font-medium tracking-[6px] text-[#DCCB8D]">
-          FOR SNOOKER CLUBS
+      <div className="flex flex-col gap-[18px]">
+        <p className="font-inter text-[17px] font-medium tracking-[6px] text-[#DCCB8D]">
+          FOR  SNOOKER  CLUBS
         </p>
 
-        <h1 className="flex flex-col font-barlow text-[64px] font-bold leading-[1.05]">
+        <h1 className="flex flex-col font-barlow text-[89px] font-bold leading-[1.05]">
           <span className="text-[#F4F6F1]">REGISTER</span>
 
           <span className="text-[#F6C744]">YOUR CLUB</span>
@@ -16,7 +16,7 @@ export default function ClubIntro() {
 
       {/* Details Group */}
       <div className="flex flex-col gap-[24px]">
-        <p className="font-inter text-[18px] leading-[1.55] text-[#A9B8B0]">
+        <p className="font-inter text-[20px] leading-[1.55] text-[#A9B8B0]">
           Put your tournaments online. Players join and pay from their phones,
           and fixtures and rankings run themselves.
         </p>
