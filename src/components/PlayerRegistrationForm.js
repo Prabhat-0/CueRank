@@ -117,7 +117,7 @@ export default function PlayerRegistrationForm() {
           Already have an account?{" "}
           <Link
             href="/login"
-            className="font-inter text-[16px] font-semibold text-[#55E489] hover:underline"
+            className=" ml-[6px] font-inter text-[16px] font-semibold text-[#55E489] hover:underline"
           >
             Log in
           </Link>

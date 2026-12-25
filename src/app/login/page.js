@@ -17,12 +17,12 @@ export default function LoginPage() {
       {/* Login card */}
       <div className="relative z-10 flex w-full max-w-[550px] flex-col gap-[30px] rounded-[40px] border border-[#1B2824]/70 bg-[#101715]/40 p-[40px] backdrop-blur-[14px]">
         {/* Heading */}
-        <h1 className="font-barlow text-[30px] font-semibold leading-[98%] text-[#F4F6F1]">
+        <h1 className=" text-center font-barlow text-[30px] font-semibold leading-[98%] text-[#F4F6F1]">
           Welcome to CueRank
         </h1>
 
         {/* Description */}
-        <p className="w-full max-w-[397px] font-inter text-[16px] font-normal leading-[100%] tracking-[-0.48px] text-[#A9B8B0]">
+        <p className="mx-auto text-center w-full max-w-[397px] font-inter text-[16px] font-normal leading-[100%] tracking-[-0.48px] text-[#A9B8B0]">
           A code will be sent to your email to help reset password
         </p>
         <form className="flex w-full flex-col gap-[30px]">
@@ -71,7 +71,7 @@ export default function LoginPage() {
 
           <Link
             href="/club-register"
-            className="inline-block w-fit font-inter text-[16px] font-semibold leading-[1.25] tracking-normal"
+            className="ml-[6px] inline-block w-fit font-inter text-[16px] font-semibold leading-[1.25] tracking-normal"
             style={{
               backgroundImage:
                 "linear-gradient(90deg, #55E489 0%, #00A03B 100%)",
