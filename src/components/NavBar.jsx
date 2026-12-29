@@ -138,7 +138,7 @@ const NavBar = () => {
                 bg="bg-white/5"
               />
               <Button
-                href="/register"
+                href="/club-register"
                 text="Register"
                 padding="px-7.5 py-3 xl:px-5"
                 textStyle="font-inter text-black font-semibold text-sm"
@@ -258,7 +258,7 @@ const NavBar = () => {
               bg="bg-white/5"
             />
             <Button
-              href="/register"
+              href="/club-register"
               text="Register"
               padding="px-4 py-2.5"
               textStyle="font-inter text-black font-semibold text-sm"

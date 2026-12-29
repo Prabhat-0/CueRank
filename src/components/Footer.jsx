@@ -112,7 +112,7 @@ const Footer = () => {
         {/* CTAs */}
         <div className="col-span-2 flex flex-col gap-5 sm:flex-row lg:col-span-1 lg:flex-col">
           <Button
-            href="#"
+            href="/club-register"
             text="Register your club"
             padding="px-7.5 py-3.5 max-h-[48px]"
             textStyle="font-inter font-medium text-lg text-black"
@@ -121,7 +121,7 @@ const Footer = () => {
             width="w-full"
           />
           <Button
-            href="#"
+            href="/player-register"
             text="Register as a player"
             padding="px-7.5 py-3.5 max-h-[48px]"
             textStyle="font-inter font-medium text-lg text-active"

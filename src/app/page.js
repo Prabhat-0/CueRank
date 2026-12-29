@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
-import HeroImage from "../../public/Hero-Img.png";
+import HeroImage from "../../public/Hero-img.png";
 import BG from "../../public/BG.png";
 import Arjun from "../../public/Arjun.png";
 import Daniel from "../../public/Daniel.png";
@@ -243,7 +243,7 @@ export default function Home() {
 
                     <div className="flex w-full flex-row gap-3 whitespace-nowrap sm:w-auto sm:gap-4">
                         <Button
-                            href="#"
+                            href="/player-register"
                             text="Register as a player"
                             padding="px-6 md:px-8 xl:px-10 py-3 md:py-3.5"
                             textStyle="font-inter font-semibold text-[12px] md:text-base text-[#11291E]"
@@ -251,7 +251,7 @@ export default function Home() {
                             width="w-full sm:w-fit"
                         />
                         <Button
-                            href="#"
+                            href="/club-register"
                             text="Register your club"
                             padding="px-6 md:px-8 xl:px-10 py-3 md:py-3.5"
                             textStyle="font-inter font-semibold text-[12px] md:text-base text-inactive"
