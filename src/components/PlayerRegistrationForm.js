@@ -3,8 +3,8 @@ import Link from "next/link";
 
 export default function PlayerRegistrationForm() {
   return (
-    <form className="flex flex-col w-full gap-[25px] rounded-[40px] border border-[#1B2824]/70 bg-[#101715]/40  p-[40px] backdrop-blur-[14px]">
-      <h2 className="font-barlow text-[24px] font-semibold leading-[1.2] text-[#F4F6F1]">
+    <form className="flex flex-col w-full gap-5 sm:gap-[25px] rounded-[24px] sm:rounded-[32px] lg:rounded-[40px] border border-[#1B2824]/70 bg-[#101715]/40 p-5 sm:p-8 lg:p-[40px] backdrop-blur-[14px]">
+      <h2 className="font-barlow text-xl sm:text-[24px] font-semibold leading-[1.2] text-[#F4F6F1]">
         Player Details
       </h2>
 
@@ -92,7 +92,7 @@ export default function PlayerRegistrationForm() {
         variant="registration"
       />
       {/* Terms and Conditions */}
-      <label htmlFor="terms" className="flex items-start gap-[15px]">
+      <label htmlFor="terms" className="flex items-start gap-3 sm:gap-[15px]">
         <input
           id="terms"
           name="terms"
@@ -107,17 +107,17 @@ export default function PlayerRegistrationForm() {
       </label>
       <button
         type="submit"
-        className="flex h-[55px] w-full items-center justify-center gap-[12px] rounded-[60px] border border-[#55E489] bg-gradient-to-r from-[#55E489] to-[#00A03B] px-[30px] py-[14px] font-inter text-[16px] font-semibold text-[#092318]"
+        className="flex h-[50px] sm:h-[55px] w-full items-center justify-center gap-[12px] rounded-[60px] border border-[#55E489] bg-gradient-to-r from-[#55E489] to-[#00A03B] px-5 sm:px-[30px] py-[14px] font-inter text-[16px] font-semibold text-[#092318]"
       >
         Create Account
       </button>
       <hr className="border-white/10" />
-      <div className="flex items-center justify-center gap-[8px]">
-        <p className="font-inter text-[16px] font-semibold leading-[100%] text-white/70">
+      <div className="flex flex-wrap items-center justify-center gap-x-[8px] gap-y-2 text-center">
+        <p className="font-inter text-sm sm:text-[16px] font-semibold leading-[100%] text-white/70">
           Already have an account?{" "}
           <Link
             href="/login"
-            className=" ml-[6px] font-inter text-[16px] font-semibold text-[#55E489] hover:underline"
+            className=" ml-[6px] font-inter text-sm sm:text-[16px] font-semibold text-[#55E489] hover:underline"
           >
             Log in
           </Link>

@@ -2,12 +2,12 @@ import InputField from "./auth/InputField";
 
 export default function ContactForm() {
   return (
-    <form className="flex w-full flex-col gap-[25px] rounded-[40px] border border-[#1B2824]/70 bg-[#101715]/40 px-[40px] py-[40px] backdrop-blur-[14px]">
+    <form className="flex w-full flex-col gap-5 sm:gap-[25px] rounded-[24px] sm:rounded-[32px] lg:rounded-[40px] border border-[#1B2824]/70 bg-[#101715]/40 p-5 sm:p-8 lg:p-[40px] backdrop-blur-[14px]">
       <div className="flex flex-col gap-[10px]">
-        <h2 className="font-barlow text-[30px] font-semibold text-[#F4F6F1]">
+        <h2 className="font-barlow text-2xl sm:text-[28px] lg:text-[30px] font-semibold text-[#F4F6F1]">
           Send us a message
         </h2>
-        <p className="font-inter text-[18px] text-[#A9B8B0]">
+        <p className="font-inter text-sm sm:text-base lg:text-[18px] text-[#A9B8B0]">
           Tell us what you need and we will get back to you.
         </p>
       </div>
@@ -85,7 +85,7 @@ export default function ContactForm() {
       {/* Send Message Button */}
       <button
         type="submit"
-        className="flex h-[50px] w-full items-center justify-center gap-[12px] rounded-[60px] border border-[#55E489] bg-gradient-to-r from-[#55E489] to-[#00A03B] px-[30px] py-[14px] font-inter text-[16px] font-semibold text-[#092318]"
+        className="flex h-[50px] w-full items-center justify-center gap-[12px] rounded-[60px] border border-[#55E489] bg-gradient-to-r from-[#55E489] to-[#00A03B] px-5 sm:px-[30px] py-[14px] font-inter text-[16px] font-semibold text-[#092318]"
       >
         Send Message
       </button>

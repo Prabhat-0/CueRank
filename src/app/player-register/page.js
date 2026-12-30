@@ -14,7 +14,7 @@ export default function PlayerRegistration() {
         className="-z-20 object-cover object-top"
       />
 
-      <div className="grid w-full max-w-[1200px] grid-cols-1 gap-10 mx-auto px-5 pt-[180px] pb-16 lg:grid-cols-[460px_minmax(0,1fr)] lg:gap-[60px] lg:px-0 ">
+      <div className="mx-auto grid w-full max-w-[1200px] grid-cols-1 gap-8 px-4 pt-[120px] pb-12 sm:gap-10 sm:px-6 sm:pt-[140px] lg:grid-cols-[400px_minmax(0,1fr)] lg:gap-12 lg:px-8 xl:grid-cols-[460px_minmax(0,1fr)] xl:gap-[60px] xl:px-0 xl:pt-[180px] xl:pb-16">
         <section>
           <PlayerIntro />
         </section>

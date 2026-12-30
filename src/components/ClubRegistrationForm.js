@@ -2,7 +2,7 @@ import InputField from "./auth/InputField";
 
 export default function ClubRegistrationForm() {
   return (
-    <form className="flex flex-col w-full gap-[25px] rounded-[40px] p-[40px] border border-[#1B2824]/70 bg-[#101715]/40 backdrop-blur-[14px]">
+    <form className="flex flex-col w-full gap-5 sm:gap-[25px] rounded-[24px] sm:rounded-[32px] lg:rounded-[40px] p-5 sm:p-8 lg:p-[40px] border border-[#1B2824]/70 bg-[#101715]/40 backdrop-blur-[14px]">
       {/* Club Details */}
       <section className="flex flex-col gap-[20px]">
         {/* Section Heading */}
@@ -12,7 +12,7 @@ export default function ClubRegistrationForm() {
           </span>
 
           {/* Heading */}
-          <h2 className="font-barlow text-[30px] font-semibold leading-[98%] text-[#F4F6F1]">
+          <h2 className="font-barlow text-2xl sm:text-[28px] lg:text-[30px] font-semibold leading-[98%] text-[#F4F6F1]">
             Club details
           </h2>
         </div>
@@ -87,7 +87,7 @@ export default function ClubRegistrationForm() {
           <span className="flex h-[30px] w-[30px] shrink-0 items-center justify-center bg-[#FDD426] rounded-full font-inter text-[16px] font-semibold text-[#11291E]">
             2
           </span>
-          <h2 className="font-barlow text-[30px] font-semibold leading-[98%] text-[#F4F6F1]">
+          <h2 className="font-barlow text-2xl sm:text-[28px] lg:text-[30px] font-semibold leading-[98%] text-[#F4F6F1]">
             Owner Contact
           </h2>
         </div>
@@ -119,9 +119,9 @@ export default function ClubRegistrationForm() {
         />
       </section>
       {/* Terms and Submit */}
-      <div className="flex flex-col gap-[25px]">
+      <div className="flex flex-col gap-5 sm:gap-[25px]">
         {/* Terms Checkbox */}
-        <label htmlFor="terms" className="flex items-start gap-[15px]">
+        <label htmlFor="terms" className="flex items-start gap-3 sm:gap-[15px]">
           <input
             id="terms"
             name="terms"
@@ -138,7 +138,7 @@ export default function ClubRegistrationForm() {
         {/* Submit Button */}
         <button
           type="submit"
-          className="flex h-[55px] w-full items-center justify-center gap-[12px] rounded-[60px] border border-[#55E489] bg-gradient-to-r from-[#55E489] to-[#00A03B] px-[30px] py-[14px] font-inter text-[16px] font-semibold text-[#092318]"
+          className="flex h-[50px] sm:h-[55px] w-full items-center justify-center gap-[12px] rounded-[60px] border border-[#55E489] bg-gradient-to-r from-[#55E489] to-[#00A03B] px-5 sm:px-[30px] py-[14px] font-inter text-[16px] font-semibold text-[#092318]"
         >
           Submit for Approval
         </button>

@@ -7,7 +7,7 @@ import CueLogo from "../../public/Cue-logo 1.png";
 
 const discover = [
   { label: "About", href: "#" },
-  { label: "Contact", href: "#" },
+  { label: "Contact", href: "/contact" },
   { label: "FAQ", href: "#" },
 ];
 

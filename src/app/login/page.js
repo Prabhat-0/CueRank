@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function LoginPage() {
   return (
-    <section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden px-4">
+    <section className="relative flex min-h-screen w-full flex-col items-center overflow-hidden px-4 pt-[120px] pb-12 sm:pt-[140px] xl:pt-[170px] xl:pb-16">
       {/* Background image */}
       <Image src="/loginbg.png" alt="" fill priority className="object-cover" />
 
@@ -15,7 +15,7 @@ export default function LoginPage() {
       {/* <div className="absolute inset-0 bg-black/50"></div> */}
 
       {/* Login card */}
-      <div className="relative z-10 flex w-full max-w-[550px] flex-col gap-6 md:gap-[30px] rounded-[24px] sm:rounded-[32px] md:rounded-[40px] border border-[#1B2824]/70 bg-[#101715]/40 p-6 sm:p-8 md:p-10 backdrop-blur-[14px]">
+      <div className="relative z-10 my-auto flex w-full max-w-[550px] flex-col gap-6 md:gap-[30px] rounded-[24px] sm:rounded-[32px] md:rounded-[40px] border border-[#1B2824]/70 bg-[#101715]/40 p-6 sm:p-8 md:p-10 backdrop-blur-[14px]">
         {/* Heading */}
         <h1 className=" text-center font-barlow text-[24px] sm:text-[28px] md:text-[30px] font-semibold leading-[110%] text-[#F4F6F1]">
           Welcome to CueRank
